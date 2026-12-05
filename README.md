@@ -1,79 +1,133 @@
-# Hi, I'm Adi Rizky Ramadhan 👋
+<!-- HEADER -->
+<div align="center">
+
+# ADI RIZKY RAMADHAN
 
 ### Fullstack Web Developer
 
-I'm a Fullstack Web Developer from Indonesia, passionate about building web applications and developing solutions to solve real-world problems.
+Building practical web applications and information systems through clean, maintainable, and efficient solutions.
 
-My primary focus is web application development using **PHP and Laravel**, with experience in backend development, database management, API integration, and frontend implementation.
+<br/>
 
-I enjoy working on information systems, business process automation, and applications that deliver practical value to organizations.
+<a href="https://www.linkedin.com/in/adi-rizky-ramadhan-575572249/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:adirizkyramadhan05@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/AdiRizkyR">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
----
+<br/><br/>
 
-### Tech Stack
+<img src="https://komarev.com/ghpvc/?username=AdiRizkyR&style=flat-square&color=2563eb&label=PROFILE+VIEWS" />
 
-**Languages & Core Technologies**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frameworks & Libraries**
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Database & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+</div>
 
 ---
 
-### Areas of Expertise
+<!-- ABOUT -->
+## 👨‍💻 About Me
 
-- Fullstack Web Application Development
-- Backend Development with Laravel
-- RESTful API Development & Integration
-- Relational Database Design & Management
-- Authentication & Authorization
-- Role-Based Access Control (RBAC)
-- Single Sign-On (SSO) Integration
-- Business Process & Information Systems Development
+I'm a **Fullstack Web Developer from Indonesia**, passionate about building web applications and developing technology-driven solutions for real-world problems.
 
----
+My primary focus is on **PHP and Laravel**, with hands-on experience in backend development, database management, REST API integration, and frontend implementation.
 
-### Professional Interests
+I have worked on various web-based information systems, including financial management, enterprise applications, and institutional platforms.
 
-I'm particularly interested in:
-
-- Scalable and maintainable web application architecture.
-- Software engineering best practices and clean code.
-- Backend development and system design.
-- Database optimization and data management.
-- Exploring modern programming languages and technologies.
+I enjoy understanding business requirements, translating them into functional systems, and continuously improving my software engineering skills.
 
 ---
 
-### Currently Learning
+<!-- TECH STACK -->
+## 🛠️ Tech Stack
+
+### Languages & Core Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,js,html,css" />
+</p>
+
+### Frameworks & Libraries
+
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,bootstrap,tailwind" />
+</p>
+
+### Database & Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman" />
+</p>
+
+---
+
+<!-- EXPERTISE -->
+## 💡 Areas of Expertise
+
+| Area | Focus |
+|:---|:---|
+| Fullstack Development | End-to-end web application development |
+| Backend Engineering | Laravel, PHP, business logic |
+| API Development | RESTful API design and integration |
+| Database Management | Relational database design and SQL |
+| Authentication | RBAC, authentication and SSO |
+| Information Systems | Business processes and system workflows |
+
+---
+
+<!-- EXPERIENCE -->
+## 🚀 What I've Worked On
+
+- **Financial Management Systems** — Budgeting, procurement, asset management, and financial workflows.
+- **Enterprise Applications** — Web applications with role-based access control and Single Sign-On integration.
+- **Institutional Information Systems** — Developing applications to support organizational operations and administrative processes.
+- **Geospatial Applications** — Fullstack development for specialized web-based platforms.
+
+---
+
+<!-- LEARNING -->
+## 🌱 Currently Learning
 
 - Strengthening PHP and Object-Oriented Programming fundamentals.
-- Improving software architecture and design patterns.
-- Deepening SQL and database optimization knowledge.
-- Exploring Go and other backend technologies.
-- Improving problem-solving and engineering practices.
+- Exploring software architecture and design patterns.
+- Improving SQL, relational database design, and optimization.
+- Exploring Go and modern backend development.
+- Practicing clean code and software engineering best practices.
 
 ---
 
-### Connect With Me
+<!-- GITHUB STATS -->
+## 📊 GitHub Statistics
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adi-rizky-ramadhan-575572249/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:adirizkyramadhan05@gmail.com)
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AdiRizkyR&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdiRizkyR&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/>
+
+<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=AdiRizkyR&theme=github-dark-blue&hide_border=true" />
+
+</div>
 
 ---
+
+<!-- CONNECT -->
+## 🤝 Let's Connect
+
+I'm always interested in connecting with other developers, exchanging ideas, and exploring opportunities to build meaningful software.
+
+<div align="center">
+
+**Adi Rizky Ramadhan**
+
+[LinkedIn](https://www.linkedin.com/in/adi-rizky-ramadhan-575572249/) · [GitHub](https://github.com/AdiRizkyR) · [Email](mailto:adirizkyramadhan05@gmail.com)
+
+<br/>
 
 *Building, learning, and improving — one project at a time.*
+
+</div>
