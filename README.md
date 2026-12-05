@@ -1,88 +1,79 @@
 # Hi, I'm Adi Rizky Ramadhan 👋
 
-### Junior Web Developer | Laravel Enthusiast | Fullstack Developer
+### Fullstack Web Developer
 
-I'm a web developer from Indonesia with a strong interest in building web applications, developing backend systems, and solving real-world problems through technology.
+I'm a Fullstack Web Developer from Indonesia, passionate about building web applications and developing solutions to solve real-world problems.
 
-I primarily work with **PHP and Laravel**, focusing on backend development, database management, REST API integration, and building functional web-based information systems.
+My primary focus is web application development using **PHP and Laravel**, with experience in backend development, database management, API integration, and frontend implementation.
 
-I enjoy learning new technologies, improving my programming fundamentals, and continuously growing as a software developer.
+I enjoy working on information systems, business process automation, and applications that deliver practical value to organizations.
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
-**Languages**
-- PHP
-- JavaScript
-- SQL
+**Languages & Core Technologies**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 **Frameworks & Libraries**
-- Laravel
-- Bootstrap
-- Tailwind CSS
 
-**Database**
-- MySQL
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Tools & Platforms**
-- Git & GitHub
-- Visual Studio Code
-- Postman
-- Laragon
-- Keycloak
+**Database & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
-### 💻 Areas of Experience
+### Areas of Expertise
 
-- Web Application Development
+- Fullstack Web Application Development
 - Backend Development with Laravel
-- REST API Development & Integration
-- Database Design & Management
+- RESTful API Development & Integration
+- Relational Database Design & Management
 - Authentication & Authorization
-- Information System Development
-- CRUD Operations and Business Logic Implementation
+- Role-Based Access Control (RBAC)
+- Single Sign-On (SSO) Integration
+- Business Process & Information Systems Development
 
 ---
 
-### 🚀 Projects & Experience
+### Professional Interests
 
-Some areas I've worked on:
+I'm particularly interested in:
 
-- **Information Systems** — Developing web-based systems for institutional and organizational needs.
-- **Financial Management Systems** — Working with budgeting, procurement, asset management, and financial workflows.
-- **Enterprise Applications** — Developing applications with role-based access control and Single Sign-On integration.
-- **Web Applications** — Building frontend interfaces, backend functionality, database structures, and API integrations.
-
----
-
-### 🌱 Currently Learning
-
-- Improving PHP and Object-Oriented Programming fundamentals.
-- Deepening my understanding of software architecture and clean code.
-- Strengthening database design and SQL skills.
-- Exploring new backend technologies and programming languages.
-- Improving problem-solving and software engineering practices.
+- Scalable and maintainable web application architecture.
+- Software engineering best practices and clean code.
+- Backend development and system design.
+- Database optimization and data management.
+- Exploring modern programming languages and technologies.
 
 ---
 
-### 📊 GitHub Statistics
+### Currently Learning
 
-<!-- Replace YOUR_USERNAME with your GitHub username -->
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-### 📫 Connect With Me
-
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
-- Email: YOUR_EMAIL
+- Strengthening PHP and Object-Oriented Programming fundamentals.
+- Improving software architecture and design patterns.
+- Deepening SQL and database optimization knowledge.
+- Exploring Go and other backend technologies.
+- Improving problem-solving and engineering practices.
 
 ---
 
-*"Keep learning, keep building, and keep improving."*
+### Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adi-rizky-ramadhan-575572249/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:adirizkyramadhan05@gmail.com)
+
+---
+
+*Building, learning, and improving — one project at a time.*
