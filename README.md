@@ -27,32 +27,30 @@ Building practical web applications and information systems through clean, maint
 
 ---
 
-<!-- ABOUT -->
 ## 👨‍💻 About Me
 
 I'm a **Fullstack Web Developer from Indonesia**, passionate about building web applications and developing technology-driven solutions for real-world problems.
 
-My primary focus is on **PHP and Laravel**, with hands-on experience in backend development, database management, REST API integration, and frontend implementation.
+My primary focus is on **PHP and Laravel**, with experience in backend engineering, frontend development, database management, system integration, and business process implementation.
 
-I have worked on various web-based information systems, including financial management, enterprise applications, and institutional platforms.
+I have hands-on experience developing and maintaining web-based information systems, from designing database structures and implementing application logic to building interactive user interfaces and integrating external services.
 
-I enjoy understanding business requirements, translating them into functional systems, and continuously improving my software engineering skills.
+I enjoy understanding complex business requirements and translating them into functional, maintainable, and reliable software solutions.
 
 ---
 
-<!-- TECH STACK -->
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### Languages & Core Technologies
+### Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=php,js,html,css" />
 </p>
 
-### Frameworks & Libraries
+### Frameworks & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,bootstrap,tailwind" />
+  <img src="https://skillicons.dev/icons?i=laravel,livewire,bootstrap,tailwind" />
 </p>
 
 ### Database & Development Tools
@@ -61,44 +59,95 @@ I enjoy understanding business requirements, translating them into functional sy
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman" />
 </p>
 
+### Additional Technologies
+
+- **Templating:** Blade
+- **Authentication & Identity:** Keycloak
+- **Testing:** PHPUnit
+- **Backend Architecture:** Action-Domain Architecture
+- **API Integration:** RESTful API
+
 ---
 
-<!-- EXPERTISE -->
-## 💡 Areas of Expertise
+## ⚙️ Engineering Competencies
 
-| Area | Focus |
+### Backend Development
+
+- Developing application business logic and backend workflows.
+- Building RESTful APIs and integrating frontend with backend services.
+- Implementing CRUD operations using Laravel.
+- Structuring application logic using Controllers, Services, Actions, and DTOs.
+- Implementing request validation using Form Requests.
+- Managing database transactions for data consistency.
+- Debugging, maintaining, and improving existing applications.
+
+### Frontend Development
+
+- Building responsive and interactive web interfaces.
+- Developing administrative dashboards and user-facing applications.
+- Implementing reusable UI components.
+- Integrating frontend interfaces with backend APIs.
+- Developing dynamic interfaces using Livewire and Blade.
+- Applying Tailwind CSS and Bootstrap for UI implementation.
+- Improving usability and consistency across different screen sizes.
+
+### Database Engineering
+
+- Designing and managing relational database structures.
+- Defining relationships between entities and maintaining data integrity.
+- Implementing database migrations, indexes, and constraints.
+- Managing complex data relationships and multi-tenant structures.
+- Applying database transactions for critical business processes.
+- Maintaining historical records and implementing audit trails.
+
+### System Architecture & Integration
+
+- Implementing structured backend application architecture.
+- Integrating external services and REST APIs.
+- Implementing Single Sign-On (SSO) using Keycloak.
+- Developing Role-Based Access Control (RBAC).
+- Implementing multi-level approval workflows.
+- Integrating multiple application modules into cohesive business processes.
+
+### Software Quality & Maintenance
+
+- Performing functional and automated testing using PHPUnit.
+- Debugging and troubleshooting existing applications.
+- Identifying and fixing defects in business-critical modules.
+- Performing regression testing after feature changes.
+- Maintaining existing systems while introducing new functionality.
+- Collaborating with development teams and translating user requirements into technical solutions.
+
+---
+
+## 🧩 Business & Domain Knowledge
+
+Beyond technical implementation, I have experience translating business requirements into application workflows.
+
+| Domain | Knowledge & Implementation |
 |:---|:---|
-| Fullstack Development | End-to-end web application development |
-| Backend Engineering | Laravel, PHP, business logic |
-| API Development | RESTful API design and integration |
-| Database Management | Relational database design and SQL |
-| Authentication | RBAC, authentication and SSO |
-| Information Systems | Business processes and system workflows |
+| Financial Management | Budget planning, budget allocation, financial transactions |
+| Procurement | Purchase Request, Purchase Order, invoice processing, Three-Way Matching |
+| Accounting | Double-entry bookkeeping and financial data consistency |
+| Asset Management | Asset registration, transfers, maintenance, depreciation, disposal |
+| Enterprise Systems | Multi-tenant applications and organizational data management |
+| Document Management | Digital correspondence and document administration |
+| Learning Management | Academic data management and learning progress |
+| Affiliate Systems | User workflows, product access, and promotion activity monitoring |
 
 ---
 
-<!-- EXPERIENCE -->
-## 🚀 What I've Worked On
-
-- **Financial Management Systems** — Budgeting, procurement, asset management, and financial workflows.
-- **Enterprise Applications** — Web applications with role-based access control and Single Sign-On integration.
-- **Institutional Information Systems** — Developing applications to support organizational operations and administrative processes.
-- **Geospatial Applications** — Fullstack development for specialized web-based platforms.
-
----
-
-<!-- LEARNING -->
 ## 🌱 Currently Learning
 
 - Strengthening PHP and Object-Oriented Programming fundamentals.
-- Exploring software architecture and design patterns.
-- Improving SQL, relational database design, and optimization.
+- Deepening knowledge of software architecture and design patterns.
+- Improving SQL query optimization and database engineering.
 - Exploring Go and modern backend development.
-- Practicing clean code and software engineering best practices.
+- Improving automated testing and software quality practices.
+- Learning to build more maintainable and scalable applications.
 
 ---
 
-<!-- GITHUB STATS -->
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -115,10 +164,9 @@ I enjoy understanding business requirements, translating them into functional sy
 
 ---
 
-<!-- CONNECT -->
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with other developers, exchanging ideas, and exploring opportunities to build meaningful software.
+I'm always interested in connecting with other developers, exchanging technical knowledge, and exploring opportunities to build meaningful software.
 
 <div align="center">
 
